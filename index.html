@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Recipe Website</title>
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right,#fff1eb,#ace0f9);
+}
+h1{
+    text-align:center;
+    padding:20px;
+    color:#333;
+}
+.food-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    padding:40px;
+}
+.food-item{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+.food-item:hover{
+    transform:translateY(-5px);
+}
+.food-item img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:12px;
+}
+.food-item p{
+    font-size:18px;
+    font-weight:bold;
+    margin-top:10px;
+    color:#ff5722;
+}
+a{text-decoration:none;}
+</style>
+</head>
+
+<body>
+
+<h1>🍽️ Click a Food to View Recipe</h1>
+
+<div class="food-container">
+
+<a href="pizza.html" target="_blank">
+<div class="food-item">
+<img src="https://images.unsplash.com/photo-1604382355076-af4b0eb60143">
+<p>Pizza</p>
+</div>
+</a>
+
+<a href="biryani.html" target="_blank">
+<div class="food-item">
+<img src="https://www.thespruceeats.com/thmb/XDBL9gA6A6nYWUdsRZ3QwH084rk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SES-chicken-biryani-recipe-7367850-hero-A-ed211926bb0e4ca1be510695c15ce111.jpg">
+<p>Biryani</p>
+</div>
+</a>
+
+<a href="burger.html" target="_blank">
+<div class="food-item">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349">
+<p>Burger</p>
+</div>
+</a>
+
+<a href="dosa.html" target="_blank">
+<div class="food-item">
+<img src="https://images.pexels.com/photos/5560763/pexels-photo-5560763.jpeg?cs=srgb&dl=pexels-saveurssecretes-5560763.jpg&fm=jpg">
+<p>Dosa</p>
+</div>
+</a>
+
+<a href="pasta.html" target="_blank">
+<div class="food-item">
+<img src="https://images.unsplash.com/photo-1525755662778-989d0524087e">
+<p>Pasta</p>
+</div>
+</a>
+
+<a href="cake.html" target="_blank">
+<div class="food-item">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+<p>Cake</p>
+</div>
+</a>
+
+</div>
+
+</body>
+</html>
